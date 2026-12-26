@@ -11,6 +11,9 @@
 **인증 제품 개발과 취득**<br>
 KCMVP, CC, 보안기능확인서, GS 인증을 팀과 함께 받았습니다. 평가 기관과의 협의부터 문서, 구현, 시연까지 인증의 모든 단계를 직접 겪었습니다.
 
+**다음 암호로 넘어갈 준비**<br>
+암호 표준과 규제가 바뀌면 무엇을 언제까지 바꿔야 하는지부터 정리합니다. 양자내성암호(PQC)는 [나라별 전환 일정](https://pelicanlife.dev/blog/pqc-transition-timeline-2035/)을 한 장으로 모으고, [하이브리드 TLS를 직접 붙여](https://pelicanlife.dev/blog/pqc-hybrid-tls-interop/) 무엇부터 바꿀지 재 봤습니다.
+
 **어느 서버에서나 같은 답을 내는 암호**<br>
 AIX, HP-UX, Solaris, Linux, Windows를 함께 지원합니다. 컴파일러도 도구도 다른 11개 환경에서 같은 결과가 나와야만 출하되도록 검증을 자동화했습니다.
 
