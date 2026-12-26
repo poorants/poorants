@@ -11,8 +11,8 @@
 **인증 제품 개발과 취득**<br>
 KCMVP, CC, 보안기능확인서, GS 인증을 팀과 함께 받았습니다. 평가 기관과의 협의부터 문서, 구현, 시연까지 인증의 모든 단계를 직접 겪었습니다.
 
-**다음 암호로 넘어갈 준비**<br>
-암호 표준과 규제가 바뀌면 무엇을 언제까지 바꿔야 하는지부터 정리합니다. 양자내성암호(PQC)는 [나라별 전환 일정](https://pelicanlife.dev/blog/pqc-transition-timeline-2035/)을 한 장으로 모으고, [하이브리드 TLS를 직접 붙여](https://pelicanlife.dev/blog/pqc-hybrid-tls-interop/) 무엇부터 바꿀지 재 봤습니다.
+**세계의 보안 흐름과 국내 현장 사이 메우기**<br>
+해외 표준이 먼저 움직이면 국내 제도와 현장이 어디까지 와 있는지 살피고, 그 사이에서 지금 쓸 수 있는 답을 찾습니다. 양자내성암호(PQC)는 [해외와 국내의 전환 일정](https://pelicanlife.dev/blog/pqc-transition-timeline-2035/)을 나란히 놓고, [하이브리드 TLS를 직접 붙여](https://pelicanlife.dev/blog/pqc-hybrid-tls-interop/) 무엇부터 바꿀지 재 봤습니다. 자동 업데이트를 설계할 때는 해외에서 쓰는 다운그레이드 방지 방식을 가져오고, 서명은 국내 인증이 인정하는 알고리즘으로 맞췄습니다.
 
 **어느 서버에서나 같은 답을 내는 암호**<br>
 AIX, HP-UX, Solaris, Linux, Windows를 함께 지원합니다. 컴파일러도 도구도 다른 11개 환경에서 같은 결과가 나와야만 출하되도록 검증을 자동화했습니다.
@@ -21,7 +21,7 @@ AIX, HP-UX, Solaris, Linux, Windows를 함께 지원합니다. 컴파일러도 �
 암호 제품은 결과가 1바이트만 달라져도 고객이 자기 데이터를 읽지 못합니다. 그래서 새 구현은 출시된 버전과 바이트까지 같은지 확인하고 나서야 다음 단계로 넘깁니다.
 
 **인터넷이 닿지 않는 망의 업데이트**<br>
-하루에 열 대쯤 손으로 바꾸던 에이전트를 서명 검증과 자동 복구를 갖춘 업데이트로 바꿨고, 시험에서 50대를 2분 안에 올렸습니다. [어떻게 했는지](https://pelicanlife.dev/blog/airgap-agent-auto-update/)
+하루에 열 대쯤 손으로 바꾸던 에이전트를 서명 검증과 자동 복구를 갖춘 업데이트로 바꿨고, 시험에서 50대를 2분 안에 올렸습니다. [글 읽기](https://pelicanlife.dev/blog/airgap-agent-auto-update/)
 
 ### 일하는 방식
 
