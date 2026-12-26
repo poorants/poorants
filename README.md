@@ -1,18 +1,29 @@
 # 김동훈 · Donghun Kim
 
-Linux, AIX, HP-UX, Solaris, Windows에서 함께 동작하는 암호화 제품을 C/C++로 만듭니다. 지금은 암호화팀을 이끌며 DB와 파일 암호화 제품을 설계하고 있습니다.
+**인증을 통과하는 암호 제품을 만듭니다.**
 
-*I build encryption products in C/C++ that run on Linux, AIX, HP-UX, Solaris and Windows, and lead the team behind them.*
+데이터베이스와 파일을 암호화하는 제품, 그 안에 들어가는 암호모듈을 C/C++로 개발하고, 지금은 암호화팀을 이끌고 있습니다.
 
-### 풀어 온 문제
+*I build encryption products that pass certification: database and file encryption and the cryptographic module inside them, in C/C++. I lead the team that ships them.*
 
-- **인터넷 없는 망의 자동 업데이트.** 하루에 열 대쯤 손으로 바꾸던 서버 에이전트가 스스로 업데이트하게 했습니다. 서명을 확인하고, 실패하면 이전 버전으로 되돌아갑니다. 시험에서는 50대를 2분 안에 올렸습니다. [글 읽기](https://pelicanlife.dev/blog/airgap-agent-auto-update/)
-- **8분 걸리던 병합 전 검사를 1분 안으로.** 코딩 에이전트가 변경을 하루 수십 개씩 올리는 환경에 맞춰 시험하는 시점을 옮겼습니다. [글 읽기](https://pelicanlife.dev/blog/mr-ci-local-signoff/)
-- **양자내성암호 전환 순서.** 하이브리드 TLS를 직접 붙여 재 보고, 무엇부터 바꿀지 숫자로 정리했습니다. [글 읽기](https://pelicanlife.dev/blog/pqc-hybrid-tls-interop/)
-- **매번 처음부터 다시 조사하는 코딩 에이전트.** 한 번 알아낸 것을 다음 세션이 찾아 쓰는 지식 저장소 [새록(Saerok)](https://github.com/poorants/saerok)을 만들어 오픈소스로 공개했습니다.
+### 맡아 온 일
 
-### 지나온 길
+**인증 제품 개발과 취득**<br>
+KCMVP, CC, 보안기능확인서, GS 인증을 팀과 함께 받았습니다. 평가 기관과의 협의부터 문서, 구현, 시연까지 인증의 모든 단계를 직접 겪었습니다.
 
-2013년에 솔루션 엔지니어로 시작해 고객 현장에서 설치와 기술지원을 했고, QA 엔지니어를 거쳐 2018년부터 암호모듈과 암호화 제품을 개발했습니다. KCMVP, CC, GS 같은 제품 인증도 팀과 함께 진행했습니다.
+**어느 서버에서나 같은 답을 내는 암호**<br>
+AIX, HP-UX, Solaris, Linux, Windows를 함께 지원합니다. 컴파일러도 도구도 다른 11개 환경에서 같은 결과가 나와야만 출하되도록 검증을 자동화했습니다.
+
+**이미 암호화된 데이터를 지키는 교체**<br>
+암호 제품은 결과가 1바이트만 달라져도 고객이 자기 데이터를 읽지 못합니다. 그래서 새 구현은 출시된 버전과 바이트까지 같은지 확인하고 나서야 다음 단계로 넘깁니다.
+
+**인터넷이 닿지 않는 망의 업데이트**<br>
+하루에 열 대쯤 손으로 바꾸던 에이전트를 서명 검증과 자동 복구를 갖춘 업데이트로 바꿨고, 시험에서 50대를 2분 안에 올렸습니다. [어떻게 했는지](https://pelicanlife.dev/blog/airgap-agent-auto-update/)
+
+### 일하는 방식
+
+2013년에 고객사를 다니며 제품을 설치하는 일로 시작했습니다. QA를 거쳐 개발자가 된 뒤에는 그때 손으로 하던 패치를 프로그램으로 만들었습니다. 지금도 불편을 견디기보다 원인을 없애는 쪽을 고릅니다.
+
+요즘은 AI 코딩 에이전트와 함께 개발합니다. 코드는 AI가 쓰더라도 합격 여부는 AI가 아닌 시험이 정하게 합니다. 에이전트가 알아낸 것을 잊지 않게 하는 지식 저장소 [새록(Saerok)](https://github.com/poorants/saerok)은 오픈소스로 공개했습니다.
 
 [블로그](https://pelicanlife.dev/blog/) · [LinkedIn](https://www.linkedin.com/in/donghun-kim-65a7623b2/)
